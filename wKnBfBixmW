@@ -1,0 +1,22 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+selected_color = random.choice(colors)
+print(f'The selected color is: {selected_color}')
+
+numbers = list(range(1, 11))
+random.shuffle(numbers)
+print(f'The shuffled numbers are: {numbers}')
+
+dice1 = random.randint(1, 6)
+dice2 = random.randint(1, 6)
+print(f'The result of rolling two dice: {dice1}, {dice2}')
+
+coin_flip = random.choice(['Heads', 'Tails'])
+print(f'The result of flipping a coin: {coin_flip}')
+
+password_length = 8
+password = ''.join(random.choices('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890', k=password_length))
+print(f'The generated password is: {password}')
+```
